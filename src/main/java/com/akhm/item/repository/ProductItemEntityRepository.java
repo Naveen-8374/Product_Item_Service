@@ -9,5 +9,7 @@ import com.akhm.item.repository.entity.ProductItemEntity;
 
 @Repository
 public interface ProductItemEntityRepository extends JpaRepository<ProductItemEntity, UUID> {
-
+	
+	//for runtime exception printing 
+	boolean existsByItemCode(String itemCode);
 }
